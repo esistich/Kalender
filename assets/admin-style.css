@@ -1,0 +1,47 @@
+.mk-category-form {
+    margin-bottom: 15px;
+    padding: 10px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+.mk-category-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.mk-input {
+    flex: 1;
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.mk-color-picker {
+    width: 40px;
+    height: 40px;
+    border: none;
+    cursor: pointer;
+}
+.mk-color-preview {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 1px solid #aaa;
+}
+.mk-button {
+    padding: 6px 12px;
+    background: #0073aa;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.mk-button:hover {
+    background: #005a87;
+}
+.mk-danger {
+    background: #d63638;
+}
+.mk-danger:hover {
+    background: #a00;
+}
